@@ -1,0 +1,84 @@
+/* 🌟 FORM CONTAINER */
+.form-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  background: #f8f9fb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+}
+
+/* 🌟 FORM TITLE */
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #222;
+  font-weight: bold;
+}
+
+/* 🌟 LABELS */
+label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* 🌟 INPUTS, SELECTS, TEXTAREAS */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Focus effect for better UI */
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #0070f3;
+  box-shadow: 0 0 5px rgba(0, 112, 243, 0.3);
+  outline: none;
+}
+
+/* 🌟 TEXTAREA */
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* 🌟 PHONE FIELD (Dropdown + Input together) */
+.phone-field {
+  display: flex;
+  gap: 8px;
+}
+
+.phone-field select {
+  width: 35%;
+}
+
+/* 🌟 BUTTON */
+button {
+  width: 100%;
+  padding: 15px;
+  background: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #005ec2;
+}
+
